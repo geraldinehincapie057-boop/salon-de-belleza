@@ -1,0 +1,165 @@
+
+/* Estilos generales del sistema del salon de belleza */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff5f8;
+  color: #444;
+}
+
+.contenedor {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.encabezado {
+  background: linear-gradient(135deg, #e88cae, #c65d8b);
+  color: white;
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.encabezado h1 {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.encabezado p {
+  font-size: 17px;
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+section {
+  margin-bottom: 35px;
+}
+
+h2 {
+  color: #bd557f;
+  margin-bottom: 20px;
+}
+
+.bienvenida {
+  text-align: center;
+  padding: 30px 15px;
+  background-color: white;
+  border-radius: 15px;
+}
+
+.bienvenida p {
+  line-height: 1.7;
+}
+
+.lista-servicios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.tarjeta {
+  background: white;
+  padding: 25px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 3px 12px #e8c6d3;
+}
+
+.tarjeta h3 {
+  color: #bd557f;
+  margin-bottom: 12px;
+}
+
+.tarjeta p {
+  font-weight: bold;
+}
+
+.formulario {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 3px 12px #e8c6d3;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+label {
+  font-weight: bold;
+  color: #8d4565;
+}
+
+input, select {
+  padding: 12px;
+  border: 1px solid #e5b4c8;
+  border-radius: 8px;
+  font-size: 15px;
+  width: 100%;
+}
+
+input:focus, select:focus {
+  outline: 2px solid #d77b9e;
+}
+
+button {
+  background-color: #c65d8b;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #a94470;
+}
+
+.mensaje {
+  margin-top: 15px;
+  color: #a94470;
+  font-weight: bold;
+}
+
+.mis-citas {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.cita {
+  background: #fff0f5;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  line-height: 1.7;
+}
+
+footer {
+  background-color: #bd557f;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 600px) {
+  .encabezado h1 {
+    font-size: 28px;
+  }
+
+  .formulario {
+    padding: 20px;
+  }
+}
